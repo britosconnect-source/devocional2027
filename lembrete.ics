@@ -1,0 +1,624 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Igreja Recomecar//Devocional Janeiro 2027//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:devocional-2027-01-01@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270101T100000Z
+DTEND:20270101T101500Z
+SUMMARY:Devocional\, dia 1: Como queremos entrar?
+DESCRIPTION:Eis que faço uma coisa nova\; agora está saindo à luz. (Is
+ aías 43:19)\n\nDeus não está perguntando como nós chegamos até aqui
+ . Ele está perguntando como queremos entrar.\n\nOração: Senhor\, nós
+  te entregamos este ano inteiro\, os dias que esperamos com alegria e os
+  que nos dão medo. Entra conosco. Amém.\n\nLeia o dia de hoje: https:/
+ /britosconnect-source.github.io/devocional2027/#dia1
+URL:https://britosconnect-source.github.io/devocional2027/#dia1
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 1: Como queremos entrar?
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-02@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270102T100000Z
+DTEND:20270102T101500Z
+SUMMARY:Devocional\, dia 2: Ele continua o mesmo
+DESCRIPTION:Jesus Cristo é o mesmo\, ontem\, e hoje\, e eternamente. (He
+ breus 13:8)\n\nQuem se afastou no ano que passou pode voltar hoje mesmo\
+ , sem precisar arrumar a casa primeiro.\n\nOração: Jesus\, as lutas me
+ xeram conosco\, e o Senhor permaneceu fiel. Traz de volta quem se afasto
+ u\, a começar pelo meu coração. Amém.\n\nLeia o dia de hoje: https:/
+ /britosconnect-source.github.io/devocional2027/#dia2
+URL:https://britosconnect-source.github.io/devocional2027/#dia2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 2: Ele continua o mesmo
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-03@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270103T100000Z
+DTEND:20270103T101500Z
+SUMMARY:Devocional\, dia 3: Não deixe virar costume
+DESCRIPTION:Os galileus o receberam\, porque tinham visto todas as coisas
+  que fizera em Jerusalém. (João 4:45)\n\nAquele que está no nosso mei
+ o pode\, com uma só palavra\, mudar a história de qualquer um de nós.
+ \n\nOração: Perdoa-nos\, Senhor\, por tratar como comum aquilo que é 
+ santo. Devolve à tua igreja a alegria de estar na tua presença. Amém.
+ \n\nLeia o dia de hoje: https://britosconnect-source.github.io/devociona
+ l2027/#dia3
+URL:https://britosconnect-source.github.io/devocional2027/#dia3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 3: Não deixe virar costume
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-04@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270104T100000Z
+DTEND:20270104T101500Z
+SUMMARY:Devocional\, dia 4: Ele é maior do que aquilo que faz
+DESCRIPTION:Jesus mesmo testificou que um profeta não recebe honra na su
+ a própria pátria. (João 4:44)\n\nDeus é santo\, é bom\, é justo e 
+ é nosso Pai. Ele merece a nossa companhia também no dia em que não te
+ mos nada para pedir.\n\nOração: Pai\, hoje nós viemos só para estar 
+ contigo. Obrigado por seres quem Tu és. Amém.\n\nLeia o dia de hoje: h
+ ttps://britosconnect-source.github.io/devocional2027/#dia4
+URL:https://britosconnect-source.github.io/devocional2027/#dia4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 4: Ele é maior do que aquilo que faz
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-05@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270105T100000Z
+DTEND:20270105T101500Z
+SUMMARY:Devocional\, dia 5: Voltar ao primeiro amor
+DESCRIPTION:Lembra-te\, pois\, donde caíste\, e arrepende-te\, e pratica
+  as primeiras obras. (Apocalipse 2:5)\n\nNão espere sentir para fazer. 
+ Comece\, e o Senhor vai aquecendo o coração no caminho.\n\nOração: S
+ enhor\, nós nos lembramos do dia em que nos encontraste. Acende de novo
+  em nós aquele primeiro amor. Amém.\n\nLeia o dia de hoje: https://bri
+ tosconnect-source.github.io/devocional2027/#dia5
+URL:https://britosconnect-source.github.io/devocional2027/#dia5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 5: Voltar ao primeiro amor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-06@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270106T100000Z
+DTEND:20270106T101500Z
+SUMMARY:Devocional\, dia 6: Faz de novo\, Senhor
+DESCRIPTION:Aviva\, ó Senhor\, a tua obra no meio dos anos. (Habacuque 3
+ :2)\n\nQuando você pedir que Deus avive a igreja\, lembre que a igreja 
+ começa na cadeira em que você está sentado.\n\nOração: Aviva a tua 
+ obra\, Senhor\, e começa em nós. Não queremos viver só do que fizest
+ e ontem. Amém.\n\nLeia o dia de hoje: https://britosconnect-source.gith
+ ub.io/devocional2027/#dia6
+URL:https://britosconnect-source.github.io/devocional2027/#dia6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 6: Faz de novo\, Senhor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-07@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270107T100000Z
+DTEND:20270107T101500Z
+SUMMARY:Devocional\, dia 7: Perseverando juntos
+DESCRIPTION:E perseveravam na doutrina dos apóstolos e na comunhão\, no
+  partir do pão e nas orações. (Atos 2:42)\n\nHoje é o primeiro culto
+  do ano. Eu quero ver você lá.\n\nOração: Senhor\, faz de nós uma i
+ greja que persevera na tua Palavra e no amor de uns pelos outros. Amém.
+ \n\nLeia o dia de hoje: https://britosconnect-source.github.io/devociona
+ l2027/#dia7
+URL:https://britosconnect-source.github.io/devocional2027/#dia7
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 7: Perseverando juntos
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-08@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270108T100000Z
+DTEND:20270108T101500Z
+SUMMARY:Devocional\, dia 8: Um pai com o coração apertado
+DESCRIPTION:Havia um oficial do rei\, cujo filho estava enfermo em Cafarn
+ aum. (João 4:46)\n\nTalvez você ainda não veja\, mas Ele já sabe o c
+ aminho da sua casa.\n\nOração: Senhor\, Tu conheces o quarto da nossa 
+ casa que ninguém mais vê. Entra ali e cuida de nós. Amém.\n\nLeia o 
+ dia de hoje: https://britosconnect-source.github.io/devocional2027/#dia8
+URL:https://britosconnect-source.github.io/devocional2027/#dia8
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 8: Um pai com o coração apertado
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-09@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270109T100000Z
+DTEND:20270109T101500Z
+SUMMARY:Devocional\, dia 9: Até onde a gente dá conta
+DESCRIPTION:Rogou-lhe que descesse e lhe curasse o filho\; pois estava à
+  morte. (João 4:47)\n\nQuando a nossa força acaba\, a dele continua in
+ teira.\n\nOração: Pai\, nós chegamos ao nosso limite\, e o Senhor nã
+ o tem limite. Descansamos em ti esta noite. Amém.\n\nLeia o dia de hoje
+ : https://britosconnect-source.github.io/devocional2027/#dia9
+URL:https://britosconnect-source.github.io/devocional2027/#dia9
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 9: Até onde a gente dá conta
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-10@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270110T100000Z
+DTEND:20270110T101500Z
+SUMMARY:Devocional\, dia 10: À mesa do Senhor
+DESCRIPTION:Porque todas as vezes que comerdes deste pão e beberdes do c
+ álice estareis anunciando a morte do Senhor\, até que ele venha. (1 Co
+ ríntios 11:26)\n\nHoje é dia de Ceia. Venha com o coração preparado.
+ \n\nOração: Senhor Jesus\, obrigado pelo teu corpo e pelo teu sangue. 
+ Sonda o nosso coração e prepara a tua igreja para a tua mesa. Amém.\n
+ \nLeia o dia de hoje: https://britosconnect-source.github.io/devocional2
+ 027/#dia10
+URL:https://britosconnect-source.github.io/devocional2027/#dia10
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 10: À mesa do Senhor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-11@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270111T100000Z
+DTEND:20270111T101500Z
+SUMMARY:Devocional\, dia 11: Ele mesmo foi
+DESCRIPTION:Quando ele soube que Jesus tinha vindo da Judeia para a Galil
+ eia\, foi ter com ele. (João 4:47)\n\nSe hoje a sua fé cabe em uma fra
+ se\, leve essa frase.\n\nOração: Jesus\, nós viemos pessoalmente\, do
+  jeito que estamos. Cremos. Ajuda-nos na nossa falta de fé. Amém.\n\nL
+ eia o dia de hoje: https://britosconnect-source.github.io/devocional2027
+ /#dia11
+URL:https://britosconnect-source.github.io/devocional2027/#dia11
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 11: Ele mesmo foi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-12@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270112T100000Z
+DTEND:20270112T101500Z
+SUMMARY:Devocional\, dia 12: Deus com o pó da nossa estrada
+DESCRIPTION:E o Verbo se fez carne\, e habitou entre nós\, cheio de gra
+ ça e de verdade. (João 1:14)\n\nO Deus que habitou entre nós continua
+  perto do seu povo.\n\nOração: Senhor Jesus\, verdadeiro Deus e verdad
+ eiro homem\, obrigado por teres vindo morar no meio de nós. Nós te ado
+ ramos. Amém.\n\nLeia o dia de hoje: https://britosconnect-source.github
+ .io/devocional2027/#dia12
+URL:https://britosconnect-source.github.io/devocional2027/#dia12
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 12: Deus com o pó da nossa estrada
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-13@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270113T100000Z
+DTEND:20270113T101500Z
+SUMMARY:Devocional\, dia 13: Queremos o pão ou queremos o Senhor?
+DESCRIPTION:Me buscais\, não porque vistes sinais\, mas porque comestes 
+ do pão e vos saciastes. (João 6:26)\n\nQue o Senhor nos encontre na su
+ a presença com a mesa cheia e com a mesa vazia.\n\nOração: Senhor\, T
+ u és melhor do que tudo o que já nos deste. Livra-nos de te buscar só
+  pelo pão. Amém.\n\nLeia o dia de hoje: https://britosconnect-source.g
+ ithub.io/devocional2027/#dia13
+URL:https://britosconnect-source.github.io/devocional2027/#dia13
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 13: Queremos o pão ou queremos o Senhor?
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-14@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270114T100000Z
+DTEND:20270114T101500Z
+SUMMARY:Devocional\, dia 14: Quem é este no nosso barco?
+DESCRIPTION:Quem\, porventura\, é este\, que até o vento e o mar lhe ob
+ edecem? (Marcos 4:41)\n\nJesus não os colocou para fora do barco. Ele t
+ em a mesma paciência conosco.\n\nOração: Jesus\, nós queremos mais d
+ o que andar no mesmo barco. Queremos te conhecer. Amém.\n\nLeia o dia d
+ e hoje: https://britosconnect-source.github.io/devocional2027/#dia14
+URL:https://britosconnect-source.github.io/devocional2027/#dia14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 14: Quem é este no nosso barco?
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-15@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270115T100000Z
+DTEND:20270115T101500Z
+SUMMARY:Devocional\, dia 15: “Vai\, o teu filho vive”
+DESCRIPTION:Respondeu-lhe Jesus: Vai\, o teu filho vive. (João 4:50)\n\n
+ Que palavra o Senhor já colocou no seu coração neste começo de ano?\
+ n\nOração: Senhor\, nós queríamos que tudo fosse do nosso jeito\, e 
+ o Senhor nos dá a tua palavra. Ela nos basta para hoje. Amém.\n\nLeia 
+ o dia de hoje: https://britosconnect-source.github.io/devocional2027/#di
+ a15
+URL:https://britosconnect-source.github.io/devocional2027/#dia15
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 15: “Vai\, o teu filho vive”
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-16@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270116T100000Z
+DTEND:20270116T101500Z
+SUMMARY:Devocional\, dia 16: Creu e partiu
+DESCRIPTION:E o homem creu na palavra que Jesus lhe dissera\, e partiu. (
+ João 4:50)\n\nO oficial andou sobre aquilo que Jesus disse. Por isso pr
+ ecisamos tanto da Bíblia aberta.\n\nOração: Senhor\, Tu falaste\, e n
+ ós vamos. Firma os nossos passos na estrada. Amém.\n\nLeia o dia de ho
+ je: https://britosconnect-source.github.io/devocional2027/#dia16
+URL:https://britosconnect-source.github.io/devocional2027/#dia16
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 16: Creu e partiu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-17@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270117T100000Z
+DTEND:20270117T101500Z
+SUMMARY:Devocional\, dia 17: A noite em que orei pelo meu pai
+DESCRIPTION:Enviou a sua palavra\, e os sarou\, e os livrou da destruiç
+ ão. (Salmo 107:20)\n\nEm nenhuma madrugada um filho de Deus espera sozi
+ nho.\n\nOração: Pai\, envia a tua palavra à casa e ao leito de quem n
+ ós amamos. Aonde nós não alcançamos\, o Senhor alcança. Amém.\n\nL
+ eia o dia de hoje: https://britosconnect-source.github.io/devocional2027
+ /#dia17
+URL:https://britosconnect-source.github.io/devocional2027/#dia17
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 17: A noite em que orei pelo meu pai
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-18@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270118T100000Z
+DTEND:20270118T101500Z
+SUMMARY:Devocional\, dia 18: Enquanto a notícia não chega
+DESCRIPTION:Quando ele já ia descendo\, saíram-lhe ao encontro os seus 
+ servos\, e lhe disseram que seu filho vivia. (João 4:51)\n\nQuando um i
+ rmão cansar no meio da vigia\, outro ora no lugar dele.\n\nOração: Se
+ nhor\, a espera é longa\, e nós nos cansamos. Fica conosco até o dia 
+ clarear. Amém.\n\nLeia o dia de hoje: https://britosconnect-source.gith
+ ub.io/devocional2027/#dia18
+URL:https://britosconnect-source.github.io/devocional2027/#dia18
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 18: Enquanto a notícia não chega
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-19@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270119T100000Z
+DTEND:20270119T101500Z
+SUMMARY:Devocional\, dia 19: Sobre a tua palavra
+DESCRIPTION:Mestre\, trabalhamos a noite toda\, e nada apanhamos\; mas\, 
+ sobre tua palavra\, lançarei as redes. (Lucas 5:5)\n\nQue nós voltemos
+  ao mar porque Ele mandou e\, quando vier a pesca\, que o nosso coraçã
+ o continue nele.\n\nOração: Mestre\, as nossas redes estão vazias e n
+ ós estamos cansados. Mas\, sobre a tua palavra\, nós voltamos. Amém.\
+ n\nLeia o dia de hoje: https://britosconnect-source.github.io/devocional
+ 2027/#dia19
+URL:https://britosconnect-source.github.io/devocional2027/#dia19
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 19: Sobre a tua palavra
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-20@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270120T100000Z
+DTEND:20270120T101500Z
+SUMMARY:Devocional\, dia 20: A hora em que Deus falou
+DESCRIPTION:Reconheceu\, pois\, o pai ser aquela hora a mesma em que Jesu
+ s lhe dissera: O teu filho vive. (João 4:53)\n\nOlhe para trás com cal
+ ma e procure a mão de Deus.\n\nOração: Senhor\, perdoa as respostas q
+ ue recebemos sem agradecer. Hoje nós fazemos a conta e reconhecemos: fo
+ i o Senhor. Amém.\n\nLeia o dia de hoje: https://britosconnect-source.g
+ ithub.io/devocional2027/#dia20
+URL:https://britosconnect-source.github.io/devocional2027/#dia20
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 20: A hora em que Deus falou
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-21@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270121T100000Z
+DTEND:20270121T101500Z
+SUMMARY:Devocional\, dia 21: Crer antes de ver
+DESCRIPTION:Se não virdes sinais e prodígios\, de modo algum crereis. (
+ João 4:48)\n\nNós nunca vimos o rosto dele\, e o amamos.\n\nOração: 
+ Senhor\, amadurece a nossa fé. Que ela descanse em quem Tu és\, e não
+  só no que os nossos olhos alcançam. Amém.\n\nLeia o dia de hoje: htt
+ ps://britosconnect-source.github.io/devocional2027/#dia21
+URL:https://britosconnect-source.github.io/devocional2027/#dia21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 21: Crer antes de ver
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-22@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270122T100000Z
+DTEND:20270122T101500Z
+SUMMARY:Devocional\, dia 22: O relógio de Deus
+DESCRIPTION:Senhor\, desce antes que meu filho morra. (João 4:49)\n\nQua
+ ndo o prazo que nós demos vence\, o amor dele continua valendo.\n\nOra
+ ção: Pai\, nós temos pressa e temos medo. Ensina-nos a esperar sem du
+ vidar do teu amor. Amém.\n\nLeia o dia de hoje: https://britosconnect-s
+ ource.github.io/devocional2027/#dia22
+URL:https://britosconnect-source.github.io/devocional2027/#dia22
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 22: O relógio de Deus
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-23@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270123T100000Z
+DTEND:20270123T101500Z
+SUMMARY:Devocional\, dia 23: A nossa parte
+DESCRIPTION:Quem guiou o Espírito do Senhor\, ou\, como seu conselheiro 
+ o ensinou? (Isaías 40:13)\n\nDevolva a Deus o que é de Deus e faça\, 
+ com alegria e simplicidade\, aquilo que Ele pediu.\n\nOração: Senhor\,
+  perdoa os nossos palpites. Mostra a nossa parte e dá-nos força para o
+ bedecer. Amém.\n\nLeia o dia de hoje: https://britosconnect-source.gith
+ ub.io/devocional2027/#dia23
+URL:https://britosconnect-source.github.io/devocional2027/#dia23
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 23: A nossa parte
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-24@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270124T100000Z
+DTEND:20270124T101500Z
+SUMMARY:Devocional\, dia 24: Mais alto do que os nossos planos
+DESCRIPTION:Porque os meus pensamentos não são os vossos pensamentos\, 
+ nem os vossos caminhos os meus caminhos\, diz o Senhor. (Isaías 55:8)\n
+ \nQuando a resposta vier diferente\, não conclua depressa que Deus diss
+ e não ao seu bem.\n\nOração: Senhor\, os teus caminhos são mais alto
+ s do que os nossos. Recebe os nossos planos e ensina-nos a perdoar como 
+ fomos perdoados. Amém.\n\nLeia o dia de hoje: https://britosconnect-sou
+ rce.github.io/devocional2027/#dia24
+URL:https://britosconnect-source.github.io/devocional2027/#dia24
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 24: Mais alto do que os nossos planos
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-25@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270125T100000Z
+DTEND:20270125T101500Z
+SUMMARY:Devocional\, dia 25: O Jordão que a gente não queria
+DESCRIPTION:Vai\, lava-te sete vezes no Jordão\, e a tua carne tornará 
+ a ti\, e ficarás purificado. (2 Reis 5:10)\n\nNaamã desceu do carro\, 
+ desceu ao rio\, desceu do orgulho. E saiu de lá limpo.\n\nOração: Sen
+ hor\, se o caminho é o Jordão\, nós vamos ao Jordão. Tira de nós o 
+ orgulho que nos afasta da tua graça. Amém.\n\nLeia o dia de hoje: http
+ s://britosconnect-source.github.io/devocional2027/#dia25
+URL:https://britosconnect-source.github.io/devocional2027/#dia25
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 25: O Jordão que a gente não queria
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-26@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270126T100000Z
+DTEND:20270126T101500Z
+SUMMARY:Devocional\, dia 26: Mesmo se não for como pedimos
+DESCRIPTION:O nosso Deus a quem nós servimos pode nos livrar da fornalha
+  de fogo ardente. Mas se não\, fica sabendo\, ó rei\, que não servire
+ mos a teus deuses. (Daniel 3:17–18)\n\nSe Deus fizer\, Ele é Deus. Se
+  não fizer\, continuará sendo o Senhor da nossa casa.\n\nOração: Sen
+ hor\, nós sabemos que Tu podes. E\, se não for como pedimos\, continua
+ mos teus. Fica conosco no meio do fogo. Amém.\n\nLeia o dia de hoje: ht
+ tps://britosconnect-source.github.io/devocional2027/#dia26
+URL:https://britosconnect-source.github.io/devocional2027/#dia26
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 26: Mesmo se não for como pedimos
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-27@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270127T100000Z
+DTEND:20270127T101500Z
+SUMMARY:Devocional\, dia 27: A armadura que não servia
+DESCRIPTION:Não posso andar com isto\, pois não estou acostumado. E Dav
+ i tirou aquilo de sobre si. (1 Samuel 17:39)\n\nNinguém precisa ser có
+ pia de ninguém. Traga o que o Senhor colocou na sua mão.\n\nOração: 
+ Senhor dos exércitos\, nós tiramos o que não é nosso e te agradecemo
+ s pelo que nos deste. Usa a tua igreja. Amém.\n\nLeia o dia de hoje: ht
+ tps://britosconnect-source.github.io/devocional2027/#dia27
+URL:https://britosconnect-source.github.io/devocional2027/#dia27
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 27: A armadura que não servia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-28@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270128T100000Z
+DTEND:20270128T101500Z
+SUMMARY:Devocional\, dia 28: Uma casa guardada pela Palavra
+DESCRIPTION:Contra Jacó\, pois\, não há encantamento\, nem adivinhaç
+ ão contra Israel. (Números 23:23)\n\nHoje começa a nossa Conferência
+  da Família. Que a Palavra fale mais alto na sala\, na cozinha e no qua
+ rto dos filhos.\n\nOração: Senhor\, a nossa casa é tua. Nós renuncia
+ mos a toda superstição e a todo medo\, e confiamos somente em ti. Amé
+ m.\n\nLeia o dia de hoje: https://britosconnect-source.github.io/devocio
+ nal2027/#dia28
+URL:https://britosconnect-source.github.io/devocional2027/#dia28
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 28: Uma casa guardada pela Palavra
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-29@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270129T100000Z
+DTEND:20270129T101500Z
+SUMMARY:Devocional\, dia 29: E toda a sua casa creu
+DESCRIPTION:E creu ele e toda a sua casa. (João 4:53)\n\nA sua vida pode
+  ser a estrada por onde a Palavra vai chegar à sua casa.\n\nOração: S
+ enhor\, nós e a nossa casa queremos te servir. Salva os que ainda não 
+ te conhecem e faz de nós boas testemunhas. Amém.\n\nLeia o dia de hoje
+ : https://britosconnect-source.github.io/devocional2027/#dia29
+URL:https://britosconnect-source.github.io/devocional2027/#dia29
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 29: E toda a sua casa creu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-30@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270130T100000Z
+DTEND:20270130T101500Z
+SUMMARY:Devocional\, dia 30: Muito mais além
+DESCRIPTION:Àquele que é poderoso para fazer tudo muito mais abundantem
+ ente além daquilo que pedimos ou pensamos\, segundo o poder que em nós
+  opera. (Efésios 3:20)\n\nO devocional está acabando\, e a caminhada c
+ ontinua.\n\nOração: Pai\, a ti a glória na igreja e em Cristo Jesus\,
+  por todas as gerações. Obrigado por nos trazer até aqui. Amém.\n\nL
+ eia o dia de hoje: https://britosconnect-source.github.io/devocional2027
+ /#dia30
+URL:https://britosconnect-source.github.io/devocional2027/#dia30
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 30: Muito mais além
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devocional-2027-01-31@igrejarecomecar
+DTSTAMP:20261226T120000Z
+DTSTART:20270131T100000Z
+DTEND:20270131T101500Z
+SUMMARY:Devocional\, dia 31: Até que Ele venha
+DESCRIPTION:E\, se eu for e vos preparar lugar\, virei outra vez\, e vos 
+ tomarei para mim mesmo. (João 14:3)\n\nHoje encerramos a nossa Conferê
+ ncia da Família. Venha adorar com a sua casa.\n\nLeia o dia de hoje: ht
+ tps://britosconnect-source.github.io/devocional2027/#dia31
+URL:https://britosconnect-source.github.io/devocional2027/#dia31
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Devocional\, dia 31: Até que Ele venha
+END:VALARM
+END:VEVENT
+END:VCALENDAR
